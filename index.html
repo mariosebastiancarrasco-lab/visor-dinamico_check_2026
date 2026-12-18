@@ -648,7 +648,7 @@ canvas.dr {
  <header style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
   <!-- LOGO: si el repositorio es privado o lo abrís sin internet, descargá logoministerio2026.png en la misma carpeta del HTML y dejá solo src="logoministerio2026.png" -->
   <img src="logoministerio2026.png"" alt="Logo Ministerio de Educación de Jujuy" style="height: 50px; width: auto; max-width: 100%;">
-  <h1>Visor Educativo Provincial</h1>
+  <h1>Mapa Educativo Provincial</h1>
  </header>
  <div class="bar">Establecimientos <span class="pill" id="cnt"></span></div>
  <div class="scr">
@@ -784,7 +784,7 @@ document.getElementById('reset').onclick=()=>{
 // 8) LEYENDA de colores por nivel (esquina inferior izquierda del mapa)
 
 // leyenda
-document.getElementById('leg').innerHTML='<b>NIVEL/ES</b>'+[['Inicial','Inicial'],['Primario','Primario'],['Secundario','Secundario'],['Superior','Superior no universitario'],['FP','Formación profesional'],['Otros','Educación no formal']].map(([k,l])=>`<div><i style="background:${COL[k]}"></i>${l}</div>`).join('');
+document.getElementById('leg').innerHTML='<b>Niveles - Modalidades</b>'+[['Inicial','Inicial (corresponde a J. Maternal y/o J. de Infantes)'],['Primario','Primario'],['Secundario','Secundario'],['Superior','Superior no universitario'],['FP','Formación profesional'],['Otros','Educación no formal']].map(([k,l])=>`<div><i style="background:${COL[k]}"></i>${l}</div>`).join('');
 
 // estadísticas
 
