@@ -644,7 +644,12 @@ canvas.dr {
 </style></head><body>
 <!-- PANEL IZQUIERDO: buscador general + grupos de filtros con casillas (los grupos se crean desde JavaScript en #groups) -->
 <aside id="fl">
- <header><h1>Visor Educativo Provincial</h1></header>
+<!-- ENCABEZADO CON LOGO INSTITUCIONAL Y TÍTULO -->
+ <header style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
+  <!-- LOGO: si el repositorio es privado o lo abrís sin internet, descargá logoministerio2026.png en la misma carpeta del HTML y dejá solo src="logoministerio2026.png" -->
+  <img src="https://githubusercontent.com" alt="Logo Ministerio de Educación de Jujuy" style="height: 50px; width: auto; max-width: 100%;">
+  <h1>Visor Educativo Provincial</h1>
+ </header>
  <div class="bar">Establecimientos <span class="pill" id="cnt"></span></div>
  <div class="scr">
   <input type="search" id="q" placeholder="Buscar por nombre, CUE o localidad…">
