@@ -1,0 +1,1 @@
+# visor-dinamico_check_2026
